@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>UltraConnect – Accesso Pubblico</title>
+    <link rel="stylesheet" href="branding.ucss">
+</head>
+
+<body>
+
+    <!-- Header obbligatorio -->
+    <header class="uc-header">
+        <img src="ultraconnect_logo.png" class="uc-logo">
+        <span class="uc-public-icon">🌐 Rete Pubblica</span>
+    </header>
+
+    <!-- Contenitore principale -->
+    <div class="uc-container">
+
+        <h1>Benvenuto in UltraConnect Mesh 7</h1>
+        <p>Per accedere alla rete, inserisci i tuoi dati.</p>
+
+        <!-- Form pubblico -->
+        <form id="uc-form">
+
+            <label>Nome</label>
+            <input type="text" name="name" required>
+
+            <label>Email o Telefono</label>
+            <input type="text" name="contact" required>
+
+            <button type="submit">Connetti</button>
+        </form>
+
+    </div>
+
+    <!-- Countdown -->
+    <script src="countdown.js"></script>
+
+</body>
+</html>

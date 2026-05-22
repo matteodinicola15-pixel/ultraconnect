@@ -1,0 +1,14 @@
+{
+  "network_name": "UltraConnect Mesh 7",
+  "prefix": "UltraConnect-",
+  "mode": "public", 
+  "public_portal": "portal.html",
+  "private_portal": "private.html",
+  "countdown_script": "countdown.js",
+  "branding": "branding.ucss",
+  "require_name": true,
+  "require_email_or_phone": true,
+  "allow_custom_ui": true,
+  "public_icon_required": true,
+  "version": "7.0"
+}

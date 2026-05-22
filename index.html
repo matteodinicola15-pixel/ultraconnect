@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>UltraConnect Mesh 7 – Download Center</title>
+
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, sans-serif;
+            background: #050814;
+            color: #f5f5f5;
+        }
+        .header {
+            padding: 20px;
+            background: linear-gradient(135deg, #2b8cff, #6b5bff);
+            font-size: 22px;
+            font-weight: 700;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 16px;
+        }
+        nav {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        nav button {
+            padding: 10px 16px;
+            border-radius: 8px;
+            border: none;
+            background: rgba(255,255,255,0.08);
+            color: #fff;
+            cursor: pointer;
+        }
+        nav button.active {
+            background: #2b8cff;
+        }
+        .section { display: none; }
+        .section.active { display: block; }
+
+        h2 {
+            margin: 20px 0 10px;
+            border-left: 3px solid #2b8cff;
+            padding-left: 8px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 6px 6px 6px 0;
+            padding: 10px 16px;
+            border-radius: 8px;
+            border: none;
+            background: linear-gradient(135deg, #2b8cff, #6b5bff);
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            padding: 16px;
+            border-radius: 12px;
+            margin: 12px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">UltraConnect Mesh 7 – Download & USB</div>
+
+    <div class="container">
+
+        <nav>
+            <button class="tab active" data-target="download">Download</button>
+            <button class="tab" data-target="usb">Chiavette USB</button>
+            <button class="tab" data-target="guide">Guide</button>
+            <button class="tab" data-target="info">Info</button>
+        </nav>
+
+        <!-- DOWNLOAD -->
+        <section id="download" class="section active">
+            <h2>Download File UltraConnect</h2>
+            <p>Scarica i file REALI UltraConnect Mesh 7.</p>
+
+            <button class="btn" onclick="location.href='ultraconnectzip/ultraconnect_full.zip'">
+                📦 Scarica Pacchetto Completo (ZIP)
+            </button>
+
+            <p style="margin-top:16px;">Oppure scarica i singoli file:</p>
+
+            <button class="btn" onclick="location.href='ultraconnectsingle/config.json'">⚙️ config.json</button>
+            <button class="btn" onclick="location.href='ultraconnectsingle/mesh.key'">🔑 mesh.key</button>
+            <button class="btn" onclick="location.href='ultraconnectsingle/portal.html'">🌐 portal.html</button>
+            <button class="btn" onclick="location.href='ultraconnectsingle/private.html'">🔒 private.html</button>
+            <button class="btn" onclick="location.href='ultraconnectsingle/branding.ucss'">🎨 branding.ucss</button>
+            <button class="btn" onclick="location.href='ultraconnectsingle/countdown.js'">⏳ countdown.js</button>
+            <button class="btn" onclick="location.href='ultraconnectsingle/index_app.html'">🧠 index_app.html</button>
+        </section>
+
+        <!-- USB -->
+        <section id="usb" class="section">
+            <h2>Chiavette USB UltraConnect (GRATIS per ora)</h2>
+
+            <div class="card">
+                <h3>UltraConnect USB – 16GB</h3>
+                <p>Contiene tutti i file UltraConnect Mesh 7.</p>
+                <button class="btn">🛒 Richiedi GRATIS</button>
+            </div>
+
+            <div class="card">
+                <h3>UltraConnect USB – 32GB</h3>
+                <p>Versione Pro con backup.</p>
+                <button class="btn">🛒 Richiedi GRATIS</button>
+            </div>
+
+            <div class="card">
+                <h3>UltraConnect USB – 64GB</h3>
+                <p>Versione Enterprise.</p>
+                <button class="btn">🛒 Richiedi GRATIS</button>
+            </div>
+        </section>
+
+        <!-- GUIDE -->
+        <section id="guide" class="section">
+            <h2>Guide UltraConnect</h2>
+
+            <div class="card">
+                <h3>Installazione</h3>
+                <p>1. Scarica la ZIP<br>2. Copia i file su USB<br>3. Inserisci nel box UltraConnect<br>4. Accendi</p>
+            </div>
+
+            <div class="card">
+                <h3>Configurazione Nodi Mesh 7</h3>
+                <p>Nodo 1 = Core Primario<br>Nodo 2 e 3 = Mesh Node</p>
+            </div>
+        </section>
+
+        <!-- INFO -->
+        <section id="info" class="section">
+            <h2>Informazioni</h2>
+            <p>UltraConnect Mesh 7 usa la rete esistente (modem, router, 4G/5G) per creare una rete logica avanzata.</p>
+        </section>
+
+    </div>
+
+    <script>
+        const tabs = document.querySelectorAll('.tab');
+        const sections = document.querySelectorAll('.section');
+
+        tabs.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabs.forEach(b => b.classList.remove('active'));
+                sections.forEach(s => s.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById(btn.dataset.target).classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>

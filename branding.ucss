@@ -1,0 +1,102 @@
+/* ================================
+   UltraConnect Mesh 7 – Branding
+   Personalizzabile da app/web
+   ================================ */
+
+/* 🎨 Colori principali (modificabili) */
+:root {
+    --accent-color: #2b8cff;
+    --background-color: #ffffff;
+    --text-color: #222222;
+    --header-bg: #f0f4ff;
+    --button-bg: var(--accent-color);
+    --button-text: #ffffff;
+}
+
+/* 🌐 Corpo pagina */
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--background-color);
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+}
+
+/* 🔵 Header UltraConnect */
+.uc-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: var(--header-bg);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.uc-logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.uc-public-icon,
+.uc-private-label {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+/* 📦 Contenitore principale */
+.uc-container {
+    padding: 25px;
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+}
+
+.uc-container h1 {
+    margin-bottom: 10px;
+    color: var(--accent-color);
+}
+
+/* 📝 Form */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid var(--accent-color);
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ⏳ Overlay countdown */
+.uc-countdown-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.uc-countdown-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    width: 80%;
+    max-width: 350px;
+    border: 3px solid var(--accent-color);
+}

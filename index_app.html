@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>UltraConnect Mesh 7 – Portale</title>
+    <link rel="stylesheet" href="branding.ucss">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="uc-header">
+        <img src="ultraconnect_logo.png" class="uc-logo">
+        <span class="uc-private-label">⚙️ Pannello UltraConnect</span>
+    </header>
+
+    <!-- CONTENUTO PRINCIPALE -->
+    <div class="uc-container">
+
+        <h1>UltraConnect Mesh 7</h1>
+        <p>Gestisci la tua rete, scarica i file, personalizza la UI e controlla le modalità.</p>
+
+        <!-- SEZIONE DOWNLOAD ZIP -->
+        <h2>Download per dispositivi</h2>
+
+        <button onclick="location.href='zip/android.zip'">📱 Android</button>
+        <button onclick="location.href='zip/iphone.zip'">🍎 iPhone / iPad</button>
+        <button onclick="location.href='zip/windows.zip'">🖥️ Windows</button>
+        <button onclick="location.href='zip/macos.zip'">💻 macOS</button>
+        <button onclick="location.href='zip/tv.zip'">📺 Smart TV</button>
+        <button onclick="location.href='zip/generic.zip'">📦 ZIP Generico</button>
+
+        <br><br>
+
+        <!-- SEZIONE MODALITÀ RETE -->
+        <h2>Modalità rete</h2>
+
+        <button onclick="setMode('public')">🌐 Imposta rete Pubblica</button>
+        <button onclick="setMode('private')">🔒 Imposta rete Privata</button>
+
+        <p id="mode-status"></p>
+
+        <br>
+
+        <!-- SEZIONE PERSONALIZZAZIONE UI -->
+        <h2>Personalizzazione UI</h2>
+
+        <button onclick="location.href='portal.html'">🎨 Modifica Portale Pubblico</button>
+        <button onclick="location.href='private.html'">🔑 Modifica Portale Privato</button>
+        <button onclick="location.href='branding.ucss'">🖌️ Modifica Stile (branding.ucss)</button>
+
+        <br><br>
+
+        <!-- SEZIONE FILE DI RETE -->
+        <h2>File di rete</h2>
+
+        <button onclick="location.href='config.json'">⚙️ config.json</button>
+        <button onclick="location.href='mesh.key'">🔑 mesh.key</button>
+        <button onclick="location.href='countdown.js'">⏳ countdown.js</button>
+
+    </div>
+
+    <!-- SCRIPT -->
+    <script>
+        function setMode(mode) {
+            document.getElementById("mode-status").innerHTML =
+                "Modalità impostata su: <b>" + (mode === 'public' ? 'Pubblica 🌐' : 'Privata 🔒') + "</b>";
+        }
+    </script>
+
+</body>
+</html>
